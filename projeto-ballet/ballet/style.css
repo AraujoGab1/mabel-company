@@ -1,0 +1,296 @@
+/* ===========================
+   RESET BÁSICO
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===========================
+   ESTILO GERAL
+=========================== */
+body {
+    background: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #f7d4e9;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    color: #b30059;
+}
+
+/* ===========================
+   MENU
+=========================== */
+nav {
+    background: #ffe6f3;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #b30059;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #ff4da6;
+}
+
+/* ===========================
+   SEÇÕES
+=========================== */
+section {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #b30059;
+}
+
+/* ===========================
+   CARTÕES (VALORES / TURMAS)
+=========================== */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #ffe6f3;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #b30059;
+    margin-bottom: 10px;
+}
+
+/* ===========================
+   LOCALIZAÇÃO
+=========================== */
+.map {
+    width: 100%;
+    height: 350px;
+    border: none;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #f7d4e9;
+    color: #b30059;
+    font-weight: 600;
+}
+/* ===========================
+   CARDS DE VALORES — HOVER
+=========================== */
+
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.price-card {
+  position: relative;
+  background: #ffe6f3;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+}
+
+.price-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Conteúdo que só aparece no hover */
+.price-card .details {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.price-card:hover .details {
+  opacity: 1;
+  max-height: 500px;
+}
+
+/* Título sempre visível */
+.price-card h3 {
+  color: #b30059;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Preço aparece ao passar o mouse */
+.price-card p.price {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff2e8a;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.price-card:hover p.price {
+  opacity: 1;
+}
+
+/* Lista aparece somente no hover */
+.price-card ul {
+  margin-top: 15px;
+  text-align: left;
+  list-style: none;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.price-card:hover ul {
+  opacity: 1;
+}
+
+.price-card ul li {
+  margin-bottom: 6px;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+.categoria {
+  position: relative;
+}
+
+/* Esconde a imagem */
+.categoria .preview {
+  display: none;
+  position: absolute;
+  top: -10px;
+  right: -220px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #0003;
+  z-index: 20;
+}
+
+/* Mostra no hover */
+.categoria:hover .preview {
+  display: block;
+}
+.img-container {
+  position: relative;
+  width: 100%;
+}
+
+.img-container img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Texto que aparece no hover */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 10px;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+/* Efeito hover */
+.img-container:hover .overlay {
+  opacity: 1;
+}
+
+.imagem{
+  width: 400px;
+  margin-top: 10px;
+  border-radius: 5%;
+}
+.gabi{
+  width: 300px;
+  margin-top: 10px;
+  border-radius: 5%;
+}
+.teacher-img-container {
+  position: relative;
+  width: fit-content;
+  display: inline-block;
+}
+
+.teacher-img-container img {
+  width: 300px;
+  border-radius: 10px;
+  display: block;
+}
+
+.teacher-info {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  border-radius: 10px;
+  transition: 0.4s ease;
+}
+
+/* EXIBIR O TEXTO AO PASSAR O MOUSE */
+.teacher-img-container:hover .teacher-info {
+  opacity: 1;
+  visibility: visible;
+}
